@@ -1,0 +1,75 @@
+---
+title: "Vice-President's Closing Address: SASA 2026"
+author: "Renette Blignaut"
+date: 2026-11-01
+date-format: "MMMM YYYY"
+description: "The closing address of the 67th SASA conference at Wits: thanks to the 2026 Executive Committee, the Association's agenda for 2027, national and international collaboration, and six areas where the statistical profession can help move South Africa from data to evidence, action and measurable impact."
+image: ../../images/articles/presidents-column.jpg
+---
+
+## Strengthening the statistical profession and its contribution to South Africa
+
+The 67th Annual Conference of the South African Statistical Association (SASA), hosted by the University of the Witwatersrand, provided an inspiring week of workshops, scientific presentations and discussions on the role of statistics in addressing South Africa's challenges and advancing the statistical profession.
+
+In the concluding remarks, sincere appreciation was extended to all members of the SASA Executive Committee for their dedication and hard work throughout 2026. A special word of thank you was extended to the outgoing President, Professor Daniel Maposa. All members and co-opted members of the Executive Committee were acknowledged and thanked for their valuable contributions within their respective portfolios. Special recognition was given to Dr Ansie Smit for her dedicated service as Secretary and Dr Chris Muller for his contribution as Treasurer. The contribution of past SASA presidents was also acknowledged, recognising the legacy of leadership that has shaped the Association since its establishment in 1953, with Professor Barend de Loor as a founding member. The historical record includes 64 past presidents, of whom 10 (16%) have been women, reflecting the importance of continued efforts to promote diversity and representation within the profession.
+
+## Looking ahead: SASA in 2027
+
+SASA has an exciting agenda for 2027, with several initiatives aimed at strengthening collaboration between academia, industry and government. A key development is the establishment of a new Industry-Academic Advisory Committee, which will provide a platform for closer engagement between these sectors. Other priorities include education-related activities, strengthening Special Interest Groups to encourage research collaboration and knowledge sharing, and expanding funding opportunities, marketing and publications.
+
+The 68th SASA Conference will be hosted by the University of the Free State in 2027.
+
+National collaboration will remain important, particularly through SASA's engagement with organisations such as the Institute for Mathematical Sciences and Applications (IMSA), the Centre of Excellence in Mathematical and Statistical Sciences (CoE-MaSS), the Mathematical Sciences Strategic Alliance (MSSA) and Statistics South Africa (Stats SA).
+
+## Strengthening international collaboration
+
+SASA will also continue to strengthen its international presence and partnerships. Opportunities include engagement with the International Statistical Institute (ISI), particularly its conference in Africa, to be hosted in Zambia, and possible developments within the African region of the International Association for Statistical Computing (IASC).
+
+The Multivariate Data Analysis Group (MDAG), as South Africa's official member of the International Federation of Classification Societies (IFCS), will continue to contribute to international research collaboration.
+
+South Africa will also be represented in the BRICS Mathematical Sciences Conference, with participation in both the scientific and general committees. India will host the 2027 conference, followed by South Africa in 2028.
+
+IMSA will play an important role in expanding international partnerships, including its collaboration with the French National Centre for Scientific Research (CNRS) through an International Research Laboratory. Existing and developing Memoranda of Understanding with mathematical sciences centers and institutes in the United Kingdom, China, Spain, South Korea, France and East Africa provide further opportunities for joint research, training and academic exchange.
+
+## SASA's contribution to a better South Africa
+
+The statistical profession needs to move beyond producing new analytical methodologies, data analyses and reports towards creating measurable societal impact:
+
+**Moving from data to evidence, from evidence to action, and from action to measurable impact.**
+
+South Africa faces numerous complex challenges, including unemployment, poverty, education, healthcare, crime, corruption, food security, climate and weather changes, infrastructure constraints and digital inequality. Statistical thinking and sound analytical methods can help us understand these challenges, identify their underlying causes, anticipate future risks and develop evidence-based solutions.
+
+Several pressing issues highlight the potential contribution of statisticians. South Africa continues to face a serious Mathematics education crisis. In 2025, only about one-third of matriculants wrote pure Mathematics. Of those who wrote the Mathematics in 2025, only a quarter obtained a mark of 50% or higher (Phakeng, 2026).
+
+Other emerging challenges include the escalating gambling crisis, driven largely by online sports betting, economic hardship and aggressive advertising, with gambling turnover reaching R1.5 trillion in 2024/25 (Mbiza, 2026). Furthermore, South Africa recorded R2.4 billion in losses due to banking crime in 2025 (Libera, 2026). These challenges require reliable data, rigorous statistical analysis and coordinated action.
+
+## What can the statistical profession do?
+
+The statistical profession has an important responsibility to contribute meaningfully to addressing these national challenges. Six areas of action were highlighted:
+
+1. **Build partnerships:** Bring together universities, government departments, industry and civil society to address national priorities through collaborative statistical projects.
+2. **Develop young statisticians:** Equip graduates with strong foundations in statistics, data science, artificial intelligence and statistical machine learning, alongside critical thinking and applied problem-solving skills.
+3. **Promote evidence-based policymaking:** Encourage government and other decision-makers to use reliable statistical evidence when developing policies and allocating resources.
+4. **Make data accessible:** Translate complex statistical findings into clear, understandable and actionable evidence that policymakers, businesses and the public can use.
+5. **Promote ethical data and AI practices:** Ensure that statistical models and artificial intelligence applications are transparent, representative, fair and appropriate for their intended purposes.
+6. **Demonstrate impact:** Document and communicate how statistical methods have improved decisions, saved resources and contributed to better outcomes for society.
+
+These priorities reinforce the need for statisticians to engage more actively with the challenges facing the country and to demonstrate the practical value of the profession.
+
+## Acknowledgements and upcoming opportunities
+
+The conference concluded with appreciation for all the speakers who contributed to a very inspiring week of workshops and presentations. Special thanks were extended to the Local Organising Committee (LOC) and Scientific Committee for their substantial efforts in delivering a successful conference.
+
+Looking ahead to January 2027, several important SASA activities will commence. Nominations for international speakers for SASA 2027, bursary applications and submissions of conference proceedings articles will all open on **15 January 2027**. Opportunities to serve on the SASA Executive Committee will also become available, with further information to follow.
+
+The 67th SASA Conference provided an opportunity not only to celebrate the achievements of the statistical community but also to reflect on its responsibilities and future direction. As South Africa navigates increasingly complex social and economic challenges, the statistical profession has a vital role to play in ensuring that data becomes meaningful evidence, evidence informs action, and action leads to measurable impact.
+
+Renette Blignaut (Vice-President)
+
+## References
+
+Libera, M. (2026, 10 18). R2.4 billion stolen from South Africans – with some losing R800,000. *BusinessTech*. South Africa. Retrieved from <https://businesstech.co.za/news/finance/880180/r2-4-billion-stolen-from-south-africans-with-some-losing-r800000/>
+
+Mbiza, M. (2026, 01 19). Economic pressure and the gambling surge in SA — what the numbers really mean. *Daily Maverick*. Daily Maverick. Retrieved 10 30, 2026, from <https://www.dailymaverick.co.za/article/2026-01-19-economic-pressure-and-the-gambling-surge-in-sa-what-the-numbers-really-mean/>
+
+Phakeng, M. (2026, 01 23). The maths behind the 88% matric pass. *Mail&Guardian*. South Africa. Retrieved from <https://mg.co.za/thought-leader/2026-01-22-the-maths-behind-the-88-matric-pass/>
