@@ -4,7 +4,7 @@ author: "Renette Blignaut"
 date: 2026-11-01
 date-format: "MMMM YYYY"
 description: "The closing address of the 67th SASA conference at Wits: thanks to the 2026 Executive Committee, the Association's agenda for 2027, national and international collaboration, and six areas where the statistical profession can help move South Africa from data to evidence, action and measurable impact."
-image: ../../images/articles/presidents-column.jpg
+image: ../../images/people/renette-blignaut.jpg
 ---
 
 ## Strengthening the statistical profession and its contribution to South Africa
