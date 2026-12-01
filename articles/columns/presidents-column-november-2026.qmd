@@ -1,0 +1,70 @@
+---
+title: "President's Address: SASA 2026"
+author: "Daniel Maposa"
+date: 2026-11-01
+date-format: "MMMM YYYY"
+description: "The opening address of the 67th SASA conference at Wits: the SASA–Stats SA Memorandum of Understanding, the evolving statistical profession in the age of AI, publication integrity, and a message to young statisticians."
+image: ../../images/articles/presidents-column.jpg
+---
+
+*67th Annual Conference of the South African Statistical Association, Opening Ceremony, Wednesday 25 November 2026*
+
+The Vice-Chancellor and Principal of the University of the Witwatersrand (Professor Zeblon Vilakazi (in absentia)), Deputy Vice-Chancellors (in absentia), Dean of the Faculty of Science (Professor Nithaya Chetty), Head of the School of Statistics and Actuarial Science (Professor Charles Chimedza), Distinguished Keynote Speakers, Invited Guests, Esteemed Colleagues, Honoured Partners, Students, and Friends herein: I greet you all, good morning.
+
+It is my privilege and honour to welcome you to the 67th Annual Conference of the South African Statistical Association (SASA2026). Today, we gather here at the Birchwood Hotel and OR Tambo Conference Centre, as a community of thinkers and innovators who understand the fundamentals of statistics and its related disciplines. Many of you travelled a long distance to be here, some across provinces and some across oceans. Thank you for choosing to be here with us.
+
+We are meeting at a demanding time marked by global wars, economic pressures, inequality, climate instability, health challenges and diminishing research funds. At the same time, artificial intelligence (AI) is reshaping every sector we touch. In the midst of this demanding time, the world needs honest numbers, careful reasoning and people who can explain what the evidence does and does not say. That is our field of statistics, which has become very relevant and indispensable.
+
+This morning I want to reflect on three pillars: partnership, our profession, and our members.
+
+## Partnership
+
+Let me begin with partnership, because this year has given us something to celebrate. On 11 June 2026, at ISIbalo House in Pretoria, SASA and Statistics South Africa (Stats SA) signed a Memorandum of Understanding. The negotiation took us almost two years.
+
+I would like to thank the Statistician-General, Mr Risenga Maluleke and his Deputy Director-Generals for their openness and commitment. I would also like to thank the Executive Committee for their steady work behind the scenes.
+
+The agreement runs for five years and its scope is wide. It covers knowledge exchange and research collaboration, the planning of our annual conferences, capacity building and support for young statisticians and data scientists, professional standards, ethical guidelines and competency frameworks. It also covers communities of practice around emerging methods, professional accreditation, registration and continuing professional development, and a joint exploration of how SASA can grow into a recognised professional body for statisticians in this country. Stats SA has further undertaken to nominate a designated official to serve on our Executive Committee.
+
+The SASA-Stats SA agreement carries no financial obligations. What it asks of us is something harder to budget for: time, goodwill and commitment. At the signing ceremony, the Statistician-General reminded us that collaboration must go beyond a signed document and become practical initiatives with tangible outcomes. I accept that challenge on behalf of SASA, and I ask every member in this room to accept it with me.
+
+There is an African proverb that says, "If you want to go fast, go alone; if you want to go far, go together." In South Africa, statistics has a distance to be covered, and we intend to go together. That includes our sister bodies: SAMS, SAMSA, IMSA and the Mathematical Sciences Strategic Alliance (MSSA), with whom the Executive continues to work closely. Our discipline is stronger when mathematical and statistical sciences speak with one voice.
+
+## Our Profession
+
+The second pillar is the profession itself. The statistician of today wears many hats: Data scientist, data analyst, modeller, programmer, educator, adviser and guardian of ethics. This year's programme reflects that breadth and the Scientific Programme Committee, under Prof Johan Ferreira, deserves our warm thanks.
+
+The programme began on Monday and Tuesday with workshops that ranged from interpretable machine learning and AI for climate risk, to Bayesian spatial modelling, infectious disease modelling, multivariate data sourcing, and the honest question of who is doing the thinking when AI joins teaching and supervision. Our keynote line up carries the same spirit.
+
+Professor Kerrie Mengersen will show us how Bayesian thinking can help us decode the Sustainable Development Goals. Professor Rendani Mbuvha will argue that, in AI weather forecasting for Africa, calibration is the product, and that this is a statistical task through and through. Professor Marvin Wright will offer statistical foundations for explaining machine learning models. Dr Gao Maribe will ask how we should grade learning when generative AI can produce polished answers on demand. Professor Sugnet Lubbe will extend the biplot into symbolic data analysis, and Professor Şebnem Er will take us onto the roads of Cape Town to show how Bayesian models can help save lives.
+
+If you listen carefully, one thread runs through these talks. Whether the topic is health, education, road safety or weather, the question is the same: How do we know what we claim to know, and how sure are we? Uncertainty, calibration, interpretability and validity are the contributions statistics makes to the age of AI. That habit of mind is our gift to society, and we must protect it.
+
+Protecting it requires integrity. As our tools become more powerful, so does the responsibility attached to them. We must guard against algorithmic bias, irresponsible AI use, the careless use of findings, the erosion of privacy and the loss of public trust. SASA will keep its voice independent, evidence-based and principled. As the old saying reminds us, all models are wrong, but some are useful. Our duty is to be honest about which is which.
+
+Integrity is also being tested in how our work is counted. On 9 October 2026, the Minister of Higher Education and Training, Hons Buti Manamela, issued Communique 3 of 2026, setting out measures the Department is considering from May 2027 to curb the gaming of the Publication Output Subsidy. These include caps on submissions per author, no subsidy for predatory, hijacked or cloned journals, tighter rules for student and visiting fellow claims, limits on vanity and self-published books. As statisticians, our duty is not to resent the measures, but to publish work worth reading.
+
+While still on publications, the South African Statistical Journal needs your manuscripts, and the conference proceedings are still open for papers presented here with a deadline of 18 January 2027. A learned society is only as strong as the scholarship its members are willing to put forward.
+
+## Our Members
+
+The third pillar is our members, and here I want to speak directly to the students and young statisticians in this room.
+
+You are not the audience for this profession. You are its next chapter. Some of you are presenting for the first time, with a speech you have rehearsed in the mirror and slides you have changed forty times. Please know that every senior person here remembers that feeling. This week, in the oral presentations, the speed sessions and the posters you will be heard with respect and curiosity.
+
+We also know that the road is not always smooth. Funding is tight, mentorship is uneven, and the step into leadership can feel like a locked door. That is why SASA remains committed to capacity building, to mentorship initiatives such as StatSNetSA, and to giving young statisticians a real place in our governance. This evening's Young Statistician Event is a reminder that this Association is yours, and that your future matters to us.
+
+To the established members: During the Meet and Greet Event this evening, look around, find a young colleague, ask about their work, and offer one useful piece of advice. Mentorship rarely needs a formal programme. Very often it needs only someone to start the conversation.
+
+## Closing
+
+This evening there are posters to be viewed, please let us attend in numbers, and tomorrow I invite you to the Annual General Meeting at 17:00, where the future of the Association is shaped by those who show up.
+
+Ladies and gentlemen, colleagues and friends, as I conclude, I would like to thank the Local Organising Committee, chaired by Ms Anna Kaduma Gumbie, and the Scientific Programme Committee, chaired by Prof Johan Ferreira, together with the School of Statistics and Actuarial Science and the University of the Witwatersrand for hosting us so graciously. I would also like to thank our sponsors, partners, keynote speakers, workshop facilitators, and every participant who made the effort to be here.
+
+It is with great pride and optimism that I now declare the 67th Annual Conference of the South African Statistical Association officially open.
+
+May this be a week of insight, conversation, friendship and impact.
+
+Ndiyabonga, Dankie, Kea leboha, Ndo livhuwa, Ndza khensa, Ndatenda, I thank you.
+
+Daniel Maposa (President)
